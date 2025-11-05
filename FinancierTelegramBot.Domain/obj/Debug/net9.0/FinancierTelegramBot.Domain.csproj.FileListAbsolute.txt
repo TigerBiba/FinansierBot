@@ -1,0 +1,11 @@
+D:\Course\artyom_khaustov2\Lab-2\Casting\FinancierTelegramBot\FinancierTelegramBot.Domain\bin\Debug\net9.0\FinancierTelegramBot.Domain.deps.json
+D:\Course\artyom_khaustov2\Lab-2\Casting\FinancierTelegramBot\FinancierTelegramBot.Domain\bin\Debug\net9.0\FinancierTelegramBot.Domain.dll
+D:\Course\artyom_khaustov2\Lab-2\Casting\FinancierTelegramBot\FinancierTelegramBot.Domain\bin\Debug\net9.0\FinancierTelegramBot.Domain.pdb
+D:\Course\artyom_khaustov2\Lab-2\Casting\FinancierTelegramBot\FinancierTelegramBot.Domain\obj\Debug\net9.0\FinancierTelegramBot.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Course\artyom_khaustov2\Lab-2\Casting\FinancierTelegramBot\FinancierTelegramBot.Domain\obj\Debug\net9.0\FinancierTelegramBot.Domain.AssemblyInfoInputs.cache
+D:\Course\artyom_khaustov2\Lab-2\Casting\FinancierTelegramBot\FinancierTelegramBot.Domain\obj\Debug\net9.0\FinancierTelegramBot.Domain.AssemblyInfo.cs
+D:\Course\artyom_khaustov2\Lab-2\Casting\FinancierTelegramBot\FinancierTelegramBot.Domain\obj\Debug\net9.0\FinancierTelegramBot.Domain.csproj.CoreCompileInputs.cache
+D:\Course\artyom_khaustov2\Lab-2\Casting\FinancierTelegramBot\FinancierTelegramBot.Domain\obj\Debug\net9.0\FinancierTelegramBot.Domain.dll
+D:\Course\artyom_khaustov2\Lab-2\Casting\FinancierTelegramBot\FinancierTelegramBot.Domain\obj\Debug\net9.0\refint\FinancierTelegramBot.Domain.dll
+D:\Course\artyom_khaustov2\Lab-2\Casting\FinancierTelegramBot\FinancierTelegramBot.Domain\obj\Debug\net9.0\FinancierTelegramBot.Domain.pdb
+D:\Course\artyom_khaustov2\Lab-2\Casting\FinancierTelegramBot\FinancierTelegramBot.Domain\obj\Debug\net9.0\ref\FinancierTelegramBot.Domain.dll

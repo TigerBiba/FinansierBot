@@ -1,0 +1,15 @@
+D:\Course\artyom_khaustov2\Lab-2\Casting\FinancierTelegramBot\FinancierTelegramBot.Service\bin\Debug\net9.0\FinancierTelegramBot.Service.deps.json
+D:\Course\artyom_khaustov2\Lab-2\Casting\FinancierTelegramBot\FinancierTelegramBot.Service\bin\Debug\net9.0\FinancierTelegramBot.Service.dll
+D:\Course\artyom_khaustov2\Lab-2\Casting\FinancierTelegramBot\FinancierTelegramBot.Service\bin\Debug\net9.0\FinancierTelegramBot.Service.pdb
+D:\Course\artyom_khaustov2\Lab-2\Casting\FinancierTelegramBot\FinancierTelegramBot.Service\bin\Debug\net9.0\FinancierTelegramBot.Domain.dll
+D:\Course\artyom_khaustov2\Lab-2\Casting\FinancierTelegramBot\FinancierTelegramBot.Service\bin\Debug\net9.0\FinancierTelegramBot.Domain.pdb
+D:\Course\artyom_khaustov2\Lab-2\Casting\FinancierTelegramBot\FinancierTelegramBot.Service\obj\Debug\net9.0\FinancierTelegramBot.Service.csproj.AssemblyReference.cache
+D:\Course\artyom_khaustov2\Lab-2\Casting\FinancierTelegramBot\FinancierTelegramBot.Service\obj\Debug\net9.0\FinancierTelegramBot.Service.GeneratedMSBuildEditorConfig.editorconfig
+D:\Course\artyom_khaustov2\Lab-2\Casting\FinancierTelegramBot\FinancierTelegramBot.Service\obj\Debug\net9.0\FinancierTelegramBot.Service.AssemblyInfoInputs.cache
+D:\Course\artyom_khaustov2\Lab-2\Casting\FinancierTelegramBot\FinancierTelegramBot.Service\obj\Debug\net9.0\FinancierTelegramBot.Service.AssemblyInfo.cs
+D:\Course\artyom_khaustov2\Lab-2\Casting\FinancierTelegramBot\FinancierTelegramBot.Service\obj\Debug\net9.0\FinancierTelegramBot.Service.csproj.CoreCompileInputs.cache
+D:\Course\artyom_khaustov2\Lab-2\Casting\FinancierTelegramBot\FinancierTelegramBot.Service\obj\Debug\net9.0\Financie.5A1DAA7A.Up2Date
+D:\Course\artyom_khaustov2\Lab-2\Casting\FinancierTelegramBot\FinancierTelegramBot.Service\obj\Debug\net9.0\FinancierTelegramBot.Service.dll
+D:\Course\artyom_khaustov2\Lab-2\Casting\FinancierTelegramBot\FinancierTelegramBot.Service\obj\Debug\net9.0\refint\FinancierTelegramBot.Service.dll
+D:\Course\artyom_khaustov2\Lab-2\Casting\FinancierTelegramBot\FinancierTelegramBot.Service\obj\Debug\net9.0\FinancierTelegramBot.Service.pdb
+D:\Course\artyom_khaustov2\Lab-2\Casting\FinancierTelegramBot\FinancierTelegramBot.Service\obj\Debug\net9.0\ref\FinancierTelegramBot.Service.dll

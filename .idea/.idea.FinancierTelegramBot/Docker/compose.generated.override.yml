@@ -1,0 +1,21 @@
+# This is a generated file. Not intended for manual editing.
+services:
+  financiertelegrambot:
+    build:
+      context: "D:\\Course\\artyom_khaustov2\\Lab-2\\Casting\\FinancierTelegramBot"
+      dockerfile: "FinancierTelegramBot/Dockerfile"
+      target: "base"
+    command: []
+    entrypoint:
+    - "dotnet"
+    - "/app/bin/Debug/net9.0/FinancierTelegramBot.dll"
+    environment:
+      DOTNET_ENVIRONMENT: "Development"
+      DOTNET_USE_POLLING_FILE_WATCHER: "true"
+    image: "financiertelegrambot:dev"
+    ports: []
+    volumes:
+    - "D:\\Course\\artyom_khaustov2\\Lab-2\\Casting\\FinancierTelegramBot\\FinancierTelegramBot:/app:rw"
+    - "D:\\Course\\artyom_khaustov2\\Lab-2\\Casting\\FinancierTelegramBot:/src:rw"
+    - "C:\\Users\\Mickey\\.nuget\\packages:/home/app/.nuget/packages"
+    working_dir: "/app"

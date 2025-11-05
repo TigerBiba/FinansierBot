@@ -1,0 +1,27 @@
+﻿services:
+  financiertelegrambot:
+    image: financiertelegrambot
+    build:
+      context: .
+      dockerfile: FinancierTelegramBot/Dockerfile
+    depends_on:
+      - db
+    env_file:
+      - .env
+    command: [ "dotnet", "lastSolution.dll" ]
+  
+  db:
+    image: postgres:15
+    container_name: FinancierBotBd
+    restart: always
+    environment:
+      POSTGRES_DB: FinancierBotBd
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: 123
+    ports:
+      - "5435:5432"
+    volumes:
+      - db_data:/var/lib/postgresql/data
+
+volumes:
+  db_data:
